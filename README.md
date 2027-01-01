@@ -28,6 +28,8 @@ A collection of physics engine.
 
 ---
 
+[BotsTest AI Lab](https://ai.botstest.com/) : Interactive browser 3D robotics & physics simulation lab combining MuJoCo 4.2.0 WASM, Rapier3D WASM, and Cannon-es across 74 official robot models.
+
 ### Collistion Detection
 
 [lbvh](https://github.com/ToruNiina/lbvh) : an implementation of parallel linear BVH (LBVH) on GPU.
